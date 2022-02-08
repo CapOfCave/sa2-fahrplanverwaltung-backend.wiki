@@ -6,3 +6,7 @@
 | Kunde | Customer |
 | Mitarbeiter | Staff |
 | Fahrplanauskunft | TimeTableInformation | 
+| anlegen | create |
+| löschen | delete|
+| Name | name |
+| bearbeiten | modify |
