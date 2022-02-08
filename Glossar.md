@@ -10,3 +10,4 @@
 | löschen | delete|
 | Name | name |
 | bearbeiten | modify |
+| verwalten | manage |
