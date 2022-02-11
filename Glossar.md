@@ -2,12 +2,13 @@
 | --- | --- |
 | Haltestelle | BusStop |
 | Buslinie | Line |
-| Fahrplan | TimeTable |
+| Fahrplan | Schedule |
 | Kunde | Customer |
 | Mitarbeiter | Staff |
-| Fahrplanauskunft | TimeTableInformation | 
-| anlegen | create |
-| löschen | delete|
+| Fahrplanauskunft | ScheduleInformation | 
 | Name | name |
+| Endhaltestelle | finalStop |
+| anlegen | create |
+| löschen | delete |
 | bearbeiten | modify |
 | verwalten | manage |
